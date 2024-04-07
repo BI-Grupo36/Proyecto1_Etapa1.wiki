@@ -4,3 +4,11 @@ Wiki Proyecto1_Etapa1
 
 
 
+# Modelado y cuaderno ipynb
+
+
+# Archivo particion_prueba_estudiantes.csv
+
+
+# Conjunto de datos
+
