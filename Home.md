@@ -2,7 +2,7 @@ Wiki Proyecto1_Etapa1
 
 # Informe del Proyecto
 
-
+[Informe Proyecto1_Etapa1](https://github.com/BI-Grupo36/Proyecto1_Etapa1/blob/main/Informe_Proyecto_1_Etapa_1.pdf)
 
 # Modelado y cuaderno ipynb
 
