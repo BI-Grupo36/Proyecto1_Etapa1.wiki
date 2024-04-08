@@ -12,7 +12,7 @@ Wiki Proyecto1_Etapa1
 
 [Archivo particion_prueba_estudiantes.csv](https://github.com/BI-Grupo36/Proyecto1_Etapa1/blob/main/particion_prueba_estudiantes.csv)
 
-[Archivo con predicciónes](https://github.com/BI-Grupo36/Proyecto1_Etapa1/blob/main/predicciones.csv)
+[Archivo con predicciónes del particion_prueba_estudiantes](https://github.com/BI-Grupo36/Proyecto1_Etapa1/blob/main/predicciones.csv)
 
 # Video
 
