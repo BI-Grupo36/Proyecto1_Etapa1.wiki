@@ -20,7 +20,7 @@ Wiki Proyecto 1 BI
 
 [Video](https://github.com/BI-Grupo36/Proyecto1_Etapa1/blob/main/Ministerio%20de%20Comercio%2C%20Industria%20y%20Turismo%20de%20Colombia%2C%20la%20Asociaci%C3%B3n%20Hotelera%20y%20Tur%C3%ADstica%20de%20Colombia%20%E2%80%93%20COTELCO.mp4)
 
-##Resultado fase de entendimiento y preparación:
+## Resultado fase de entendimiento y preparación:
 
 [Datos transformados](https://github.com/BI-Grupo36/Proyecto1_Etapa1/blob/main/Results/TrainDataTransformed.csv)
 
